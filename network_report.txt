@@ -1,0 +1,13 @@
+NETWORK DIAGNOSTIC REPORT
+=========================
+Generated: 2026-06-18 14:19:18.087044
+
+Ping 8.8.8.8: OK
+Ping 1.1.1.1: OK
+Ping google.com: OK
+Ping github.com: OK
+
+DNS checks:
+google.com -> 216.58.207.110
+github.com -> 4.225.11.194
+microsoft.com -> 150.171.109.198
